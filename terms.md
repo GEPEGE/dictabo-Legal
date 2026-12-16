@@ -19,7 +19,7 @@ Dictabo turns your voice into text and inserts it into other apps. It works with
 
 ## 3. Free plan and one-time unlock
 
-- The free plan includes a limited number of dictations per day (currently 4).
+- The free plan includes a limited number of dictations per day (currently 10).
 - The optional **one-time unlock** ("Dictabo unlimited") removes that daily limit. It is a single payment processed by Google Play; it is not a subscription and does not include any AI usage — your own API keys are still used.
 - Prices are shown in Google Play before you buy. Refunds are handled according to Google Play's refund policy; you can also contact us.
 - The unlock is linked to your Google account and can be restored on your devices via "Restore purchase".
